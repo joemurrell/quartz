@@ -1,17 +1,16 @@
 ---
 publish: true
 created: 2026-12-17
-modified: 2026-12-17T23:31:41.368Z
+modified: 2026-12-17T23:36:42.943Z
 tags:
   - practice-plan
 ---
 
-# Practice 1: Respect (Thu Dec 17, 7:00 PM, Court 2)
+# Practice 1 (Thu Dec 17, 7:00 PM, Court 2)
 
 > [!info] Goal
 > Season thread. **R = Respect.** Learn names, be kind, say it out loud. Principles: **Go score!** and **Floor is lava** (SPACE). Offense starts with an advantage, fades later.
 
-Printable: [[Practice Plans/PDFs/2026-12-17 Practice 1 - Respect.pdf]]
 
 ## Grid
 | Start | Min | Activity                                                                  | Constraints                                                                                              |
@@ -29,8 +28,8 @@ Printable: [[Practice Plans/PDFs/2026-12-17 Practice 1 - Respect.pdf]]
 
 
 ## Notes
-- Grid links: Scarf Exchanges, Cat and Mouse and Protect the Chicken are exact notes; the 2v1 and 3v2 links go to the closest related drill (my games are adaptations). Concepts: [[CLA Methodology]], [[Coaching#Offense]].
-- Assumption: "lava" = the lane (not inside the 3pt arc) because league D must stay inside the arc and there's no 3pt shot at this level. Change if you disagree.
+- Grid links: Scarf Exchanges, Cat and Mouse and Protect the Chicken are exact notes; the 2v1 and 3v2 links go to the closest related drill (my games are adaptations). 
+
 
 ## Game takeaways
 - 
