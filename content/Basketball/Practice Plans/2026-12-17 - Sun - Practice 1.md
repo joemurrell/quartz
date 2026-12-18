@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-17
-modified: 2026-12-18T00:18:33.277Z
+modified: 2026-12-18T05:08:29.001Z
 tags:
   - practice-plan
 ---
@@ -30,15 +30,8 @@ tags:
 |       |     |                                                          |                                                                                                                               |     |
 
 
-## Notes
-- 
-
-
-## Game takeaways
-- 
-
 ## Practice log
-- Worked:
-- Flopped:
-- Who surprised me:
-- Next week:
+- Worked: EVERYTHING. 
+- Flopped: Protect the Chicken was a little too long. 3v1 Finishing maybe too long too, or could have just had more rotations. Didn't prep enough with Dave beforehand. 
+- Who surprised me: Parker, Sydney
+- Next week:  More rotations between player groups and sides of the court. 

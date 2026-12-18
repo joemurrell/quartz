@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-04T06:41:22.912Z
-modified: 2026-12-17T23:50:43.375Z
+modified: 2026-12-18T23:22:45.337Z
 tags:
   - drill
   - source/instagram
@@ -13,39 +13,45 @@ tags:
 
 # Protect the Chicken
 
-> [!tip] Coach tip
-> A playful functional-movement warm-up called "Protect the Chicken." One player (the fox) holds/dribbles the ball, a Farmer shields the chicken from the foxes. It is continuous, energetic, and lighthearted, building dribbling protection, defensive positioning, and teamwork while getting everyone moving and laughing.
+## Description
 
-## Video
+A playful tag game where a Farmer protects the Chicken from a dribbling Fox. Great warm-up for ball protection, defensive positioning and teamwork.
+
+## Setup and How It Works
+
+**Setup**
+- One ball per group, open court space.
+- Groups of 3+: Chicken, Farmer, and one or more Foxes. Extra players wait on the sideline.
+
+**How it works**
+1. The Fox dribbles and tries to tag the Chicken.
+2. The Farmer stays between the Chicken and the Fox to shield her. Shield, don't chase.
+3. The Chicken keeps moving to stay behind the Farmer.
+4. After a tag or 30 seconds, rotate roles and bring in a waiting player.
+
+### Video
 
 <iframe src="https://www.instagram.com/reel/DdqgBP7R0zM/embed" width="400" height="640" frameborder="0" scrolling="no"></iframe>
 
-[Open on Instagram](https://www.instagram.com/reel/DdqgBP7R0zM/)
+- Share with coaches (no Instagram account needed): https://www.kkinstagram.com/reel/DdqgBP7R0zM/
+- Original: [Open on Instagram](https://www.instagram.com/reel/DdqgBP7R0zM/)
 
-## Setup and how it works
-
-- Indoor court, one basketball per group; no other equipment stated.
-- Small groups (at least 3 per group: Chicken, Farmer, 1+ foxes); other players wait on the sideline and rotate in.
-
-## Constraints and progressions
+## Constraints and Progressions
 
 Ideal for 8–9 year olds — silly roles, simple rules, lots of movement, and it works as a warm-up game.
+- Progression 2: the defender starts facing away, then turns and engages on the call. Adds reaction and awareness.
 
-Note: video itself could not be played; summary is from Instagram's stored analysis and the thumbnail.
+## Key Terms
 
-## Key terms
+-
 
-- 
-
-## Coaching points
+## Coaching Points
 
 - Assign clear roles: fox (ball), Farmer (protector), Chickens.
 - The Farmer's job is to stay between the Chicken and the foxes — shield, don't just chase.
-- The fox keeps dribbling and moving while chicken flees. 
-- Version 2: the defender starts facing away, then turns and engages — adds reaction and awareness.
+- The fox keeps dribbling and moving while chicken flees.
 - Keep it fun and fast; rotate roles so everyone gets each job.
 
+## Practice Log
 
-## Practice log
-
-- 
+- 2026-12-17: planned for [[2026-12-17 - Sun - Practice 1]].
