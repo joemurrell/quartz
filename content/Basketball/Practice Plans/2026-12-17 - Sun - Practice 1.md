@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-17
-modified: 2026-12-17T23:59:51.788Z
+modified: 2026-12-18T00:18:33.277Z
 tags:
   - practice-plan
 ---
@@ -15,19 +15,19 @@ tags:
 
 ## Agenda
 
-| Start | Min | Activity                                                                 | Constraints                                                                                                                   |
-| ----- | --- | ------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------- |
-| 7:00  | 3   | Huddle: Respect                                                          | names, high-fives                                                                                                             |
-| 7:03  | 7   | [[Scarf Exchanges]]                                                      | race to 6 connections, round 2 add ball, say name loud                                                                        |
-| 7:10  | 6   | [[Cat and Mouse 1-on-1]]                                                 | cone start, D chases over left or right, offense goes the other way; 2 dribbles max; bursts of 3                              |
-| 7:16  | 2   | Water                                                                    |                                                                                                                               |
-| 7:18  | 8   | [[Protect the Chicken 1\|Protect the Chicken]] | Fox dribbles and chases; Chickens flee; Farmer shields them; v2 Farmer starts facing away; rotate roles                       |
-| 7:26  | 7   | [[3v1 Finishing]]                                                        | 3 attackers, 1 defender in the smile; each has a ball, take turns; read the space, no set move; rotate D                      |
-| 7:33  | 7   | [[2v1 Pass or Shoot]]                                                    | no cut or dribble, max 2 passes, open balanced shot; D starts under rim with ball, passes out, closes out; 3 reps then rotate |
-| 7:40  | 2   | Water                                                                    |                                                                                                                               |
-| 7:42  | 10  | [[3-on-2 Continuous\|3v2 Go Score, both hoops]]                          | offense ahead (3v2) all day; rim finish = 2; call own score; optional: floor is lava (no catch in lane)                       |
-| 7:52  | 3   | Huddle + high-fives                                                      | "What did you try today?"                                                                                                     |
-|       |     |                                                                          |                                                                                                                               |
+| Start | Min | Activity                                                 | Constraints                                                                                                                   |     |
+| ----- | --- | -------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- | --- |
+| 7:00  | 3   | Huddle: Respect                                          | names, high-fives                                                                                                             |     |
+| 7:03  | 7   | [[Scarf Exchanges]]                                      | race to 6 connections, round 2 add ball, say name loud                                                                        |     |
+| 7:10  | 6   | [[Cat and Mouse 1-on-1]]                                 | cone start, D chases over left or right, offense goes the other way; 2 dribbles max; bursts of 3                              |     |
+| 7:16  | 2   | Water                                                    |                                                                                                                               |     |
+| 7:18  | 8   | [[Protect the Chicken 1\|Protect the Chicken]]           | Fox dribbles and chases; Chickens flee; Farmer shields them; v2 Farmer starts facing away; rotate roles                       |     |
+| 7:26  | 7   | [[3v1 Finishing]]                                        | 3 attackers, 1 defender in the smile; each has a ball, take turns; read the space, no set move; rotate D                      |     |
+| 7:33  | 7   | [[2v1 Pass or Shoot]]                                    | no cut or dribble, max 2 passes, open balanced shot; D starts under rim with ball, passes out, closes out; 3 reps then rotate |     |
+| 7:40  | 2   | Water                                                    |                                                                                                                               |     |
+| 7:42  | 10  | [[Basketball/Drills/SSG/3v2 Continuous\|3v2 Continuous]] | offense ahead (3v2) all day; rim finish = 2; call own score; optional: floor is lava (no catch in lane)                       |     |
+| 7:52  | 3   | Huddle + high-fives                                      | "What did you try today?"                                                                                                     |     |
+|       |     |                                                          |                                                                                                                               |     |
 
 
 ## Notes
