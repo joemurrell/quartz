@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-17T23:54:46.235Z
-modified: 2026-12-18T23:22:45.519Z
+modified: 2026-12-21T04:56:03.823Z
 tags:
   - drill
   - source/transforming-basketball
@@ -40,7 +40,7 @@ Two offensive players, one deceptive defender. No cutting and no dribbling, so t
 ## Constraints and Progressions
 
 1. Change spots every rep (other side, both 45s, wing + top).
-2. Progression 2: 1 can't guard 2: offense must drive the first catch (baseline or middle). Teammate reacts: **hold** (drive on your side or baseline), **pull** (drive away from you), **push** (drive toward you). Driver finishes or kicks to whoever is more open. Teammate can call push/pull/hold out loud. See [[2v1 Push Pull Hold Cut]].
+2. Progression 2: 1 can't guard 2: offense must drive the first catch (baseline or middle). Teammate calls **hold** (baseline drive toward your corner, stay), **pull** (drive away from you, pull back behind) or **push** (drive toward you, move away). No cutting yet. Full write-up: [[2v1 Push Pull Hold Cut]].
 3. Progression 3: dynamic start: offense starts under the rim with the ball, teammate and defender behind. First offensive player dribbles out to a spot, then live 2v1 with no constraints, still no cutting. "If you don't connect (talk), it doesn't count."
 4. For 9U: start the defender slower or farther away, then fade the advantage.
 
